@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "87334046105",
+    "project_id": "bucketlistwithfirebase-6e53c",
+    "storage_bucket": "bucketlistwithfirebase-6e53c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:87334046105:android:3fa5b1ba3d76335f886b08",
+        "android_client_info": {
+          "package_name": "com.example.bucket_list_with_firebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCOGm6SOu-Apodk7-hynxaav4AlHMKluhE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
